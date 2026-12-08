@@ -12,6 +12,7 @@ def onAppStart(app):
     app.circleX = 1050/2
     app.circleY = 700/2
     app.circleR = 100
+    Pattern format 
 
 #CONTROLLER - automatic updates
 def onStep(app):
